@@ -1,4 +1,4 @@
-# 🛒 E-commerce Order Processing with AWS CDK (Python)
+# 🛒 Serverless E-commerce Order Processing system (Python)
 
 This project demonstrates a **serverless E-commerce Order Processing System** built using **AWS CDK (Python)**.
 
